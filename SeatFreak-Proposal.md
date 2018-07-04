@@ -8,5 +8,5 @@ Welcome to the SeatFreak wiki!
 * [Database Schema]()
 * [Routes]()
 * [Sample State]()
-* [Component Hierarchy]()
-* [Wireframes]()
+* [Component Hierarchy](component-hierarchy)
+* [Wireframes](wireframes)
