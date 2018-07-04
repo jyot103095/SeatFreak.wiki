@@ -21,7 +21,7 @@
 ## Event Tickets
 * `TicketsContainer` + `MapContainer`
   * Components:
-    * `ticketItem`
+    * `TicketItem`
       * State: `tickets[:id]`, `seats[:id]`
     * `map`
       * State: `venues[:id]`
@@ -29,9 +29,9 @@
 ## Tracker
 * `TrackerContainer`
   * Components:
-    * `trackerTabs` + `trackedItemsContainer`
+    * `TrackerTabs` + `TrackedItemsContainer`
       * State: `users[:id]`, `artists[:id]`/`events[:id]`/`teams[:id]`/`venues[:id]`
 
 ## Session
-* `ContentContainer` + `SessionFormContainer`
+* `SessionFormContainer`
   * State: `errors.login`
