@@ -1,7 +1,7 @@
 ## Home Page
 ![](https://i.imgur.com/Kf1c9GP.png)
 
-## New Session on Home Page
+## New Session on Any Page
 ![](https://i.imgur.com/0GzvHHp.png)
 
 ## Event Tickets Page
