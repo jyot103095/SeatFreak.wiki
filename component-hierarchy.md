@@ -19,11 +19,11 @@
       * State: `events[:id]`, `artists[:id]`/`venues[:id]`/`teams[:id]`
 
 ## Event Tickets
-* `TicketsContainer` + `MapContainer`
+* `TicketsContainer` + `VenueMapContainer`
   * Components:
     * `TicketItem`
       * State: `tickets[:id]`, `seats[:id]`
-    * `map`
+    * `VenueMap`
       * State: `venues[:id]`
 
 ## Tracker
