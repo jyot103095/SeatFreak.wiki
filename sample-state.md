@@ -1,6 +1,16 @@
+```
 { 
   entities:
   {
+    user: {
+      "13": {
+        id: 13,
+        username: 'jyotboat',
+        trackedEventIds: [23],
+        trackedTeamIds: [25]
+        trackedPerformerIds: [6]
+      }
+    }
     events: {
       "23": { 
         id: 23,
@@ -66,3 +76,4 @@
     currentUser: 13
   }
 }
+```
