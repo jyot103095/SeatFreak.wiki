@@ -7,10 +7,10 @@
         id: 13,
         username: 'jyotboat',
         trackedEventIds: [23],
-        trackedTeamIds: [25]
+        trackedTeamIds: [25],
         trackedPerformerIds: [6]
       }
-    }
+    },
     events: {
       "23": { 
         id: 23,
