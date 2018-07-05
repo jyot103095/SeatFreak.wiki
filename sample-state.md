@@ -5,6 +5,7 @@
     currentUser: {
       id: 13,
       username: 'jyotboat',
+      imageURL: 'somewhere',
       trackedEventIds: [23],
       trackedTeamIds: [25],
       trackedPerformerIds: [6]
