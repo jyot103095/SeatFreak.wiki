@@ -14,14 +14,14 @@
       23: { 
         id: 23,
         venueId: 2,
-        date: 09/15/2018,
+        date: "Sep 15",
         performerId: 6,
         cheapestTicketId: 125
       },
       8: {
         id: 8,
         venueId: 5,
-        date: 09/15/2018,
+        date: "Oct 30",
         teamIds: [25, 32],
         cheapestTicketId: 53
       }
