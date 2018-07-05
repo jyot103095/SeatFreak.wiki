@@ -15,7 +15,6 @@
         id: 23,
         venueId: 2,
         date: 09/15/2018,
-        time: 08:00 P.M.,
         performerId: 6,
         cheapestTicketId: 125
       },
@@ -23,7 +22,6 @@
         id: 8,
         venueId: 5,
         date: 09/15/2018,
-        time: 08:00 P.M.,
         teamIds: [25, 32],
         cheapestTicketId: 53
       }
