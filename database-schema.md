@@ -63,11 +63,45 @@ ______________________________________________
 | `id` | integer | not null, primary key |
 | `user_id` | integer | not null, foreign key |
 | `event_id` | integer | not null, foreign key |
-| `seat_id` | integer | not null, foreign key |
+| `section` | integer | not null |
+| `row` | integer | not null |
+| `seat` | integer | not null |
 | `price` | integer | not null |
 | `deal_score` | integer | not null |
 * `user_id` refers to `users`
 * `event_id` refers to `events`
 * index on `user_id`
 * index on `event_id`
-* [ `event_id`, `seat_id` ] must be unique
+______________________________________________
+
+## Tracked Events
+| column_name | data_type | validations |
+|:-------------|:----------|:----------|
+| `id` | integer | not null, primary key |
+| `event_id` | integer | not null, foreign key |
+| `user_id` | integer | not null, foreign key |
+* `event_id` refers to `events`
+* `user_id` refers to `users`
+* index on `[ user_id, event_id ], unique: true`
+______________________________________________
+
+## Tracked Performers
+| column_name | data_type | validations |
+|:-------------|:----------|:----------|
+| `id` | integer | not null, primary key |
+| `performer_id` | integer | not null, foreign key |
+| `user_id` | integer | not null, foreign key |
+* `performer_id` refers to `performers`
+* `user_id` refers to `users`
+* index on `[ user_id, performer_id ], unique: true`
+______________________________________________
+
+## Tracked Teams
+| column_name | data_type | validations |
+|:-------------|:----------|:----------|
+| `id` | integer | not null, primary key |
+| `team_id` | integer | not null, foreign key |
+| `user_id` | integer | not null, foreign key |
+* `team_id` refers to `teams`
+* `user_id` refers to `users`
+* index on `[ user_id, team_id ], unique: true`
