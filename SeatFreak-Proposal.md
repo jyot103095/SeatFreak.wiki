@@ -5,7 +5,7 @@ Welcome to the SeatFreak wiki!
 [SeatFreak Heroku]() (this link doesn't work yet)
 
 * [MVP list](mvp-list)
-* [Database Schema]()
+* [Database Schema](database-schema)
 * [Routes]()
 * [Sample State]()
 * [Component Hierarchy](component-hierarchy)
