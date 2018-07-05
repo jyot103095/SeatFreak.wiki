@@ -50,12 +50,20 @@ ___________________________________________________
 | `date` | time | not null |
 | `time` | time | not null |
 * `venue_id` refers to `venues`
-* `performer_id` refers to `performers`
-* `team_id` refers to `teams`
 * index on `venue_id`
-* index on `performer_id`
-* index on `team_id`
 ______________________________________________
+
+## EventPerformers
+| column_name | data_type | validations |
+|:-------------|:----------|:----------|
+| `id` | integer | not null, primary key |
+| `performer_id` | integer | not null, foreign key |
+| `event_id` | integer | not null, foreign key |
+* `performer_id` refers to `performers`/`teams`
+* `event_id` refers to `events`
+* index on `performer_id`
+* index on `event_id`
+_______________________________________________
 
 ## Tickets
 | column_name | data_type | validations |
