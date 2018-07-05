@@ -7,6 +7,6 @@ Welcome to the SeatFreak wiki!
 * [MVP list](mvp-list)
 * [Database Schema](database-schema)
 * [Routes]()
-* [Sample State]()
+* [Sample State](sample state)
 * [Component Hierarchy](component-hierarchy)
 * [Wireframes](wireframes)
