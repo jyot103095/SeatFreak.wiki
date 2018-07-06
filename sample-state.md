@@ -15,7 +15,7 @@
         id: 23,
         venueId: 2,
         date: "Sep 15",
-        performerId: 6,
+        performerIds: [6],
         cheapestTicketId: 125
       },
       8: {
