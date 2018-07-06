@@ -1,6 +1,6 @@
 # Front-end Routes
 * `/`
-* `/users/:user_id`
+* `/users/tracker`
 * `/events/:event_id`
 * `/venues/:venue_id`
 * `/performers/:performer_id`
