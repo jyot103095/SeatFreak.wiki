@@ -9,7 +9,7 @@
 
 
 # Backend Routes
-##Session 
+## Session 
 * `GET` `/api/session`
 * `DELETE` `/api/session`
 
