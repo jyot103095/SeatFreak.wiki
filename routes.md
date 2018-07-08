@@ -28,9 +28,5 @@
 * `PATCH` `/api/tickets/:ticket_id`
 
 ## Tracker
-* `POST` `/api/tracked_events`
-* `POST` `/api/tracked_performers`
-* `POST` `/api/tracked_teams`
-* `DELETE` `/api/tracked_events`
-* `DELETE` `/api/tracked_performers`
-* `DELETE` `/api/tracked_teams`
+* `POST` `/api/tracked_items`
+* `DELETE` `/api/tracked_items/:tracked_items_id`
