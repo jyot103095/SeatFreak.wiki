@@ -13,16 +13,15 @@
 
 ## Main Page
 * `ContentContainer`
-  * State: `events`
     * Components
       * `EventsList`
-      * State: `events[:id]`, `artists[:id]`/`venues[:id]`/`teams[:id]`
+        * State: `events`, `artists[:id]`/`venues[:id]`/`teams[:id]`
 
 ## Event Tickets
 * `TicketsIndexContainer` + `VenueMapContainer`
   * Components:
     * `TicketIndexItem`
-      * State: `tickets[:id]`
+      * State: `tickets`
     * `VenueMap`
       * State: `venues[:id]`
 
