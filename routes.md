@@ -4,7 +4,6 @@
 * `/events/:event_id`
 * `/venues/:venue_id`
 * `/performers/:performer_id`
-* `/teams/:team_id`
 * `/sell
 * `/checkout`
 
@@ -20,10 +19,11 @@
 * `GET` `/api/users/:user_id`
 
 ## Events
-* `GET` `/api/events` (filtered by params)
+* `GET` `/api/performers/:performer_id/events`
+* `GET` `/api/venues/:venue_id/events`
 
 ## Tickets
-* `GET` `/api/tickets` (filtered by params)
+* `GET` `/api/events/:event_id/tickets`
 * `POST` `/api/tickets`
 * `PATCH` `/api/tickets/:ticket_id`
 
