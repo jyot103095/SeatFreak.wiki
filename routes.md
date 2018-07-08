@@ -5,6 +5,7 @@
 * `/venues/:venue_id`
 * `/performers/:performer_id`
 * `/teams/:team_id`
+* `/sell
 * `/checkout`
 
 
