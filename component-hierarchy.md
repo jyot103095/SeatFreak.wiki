@@ -15,7 +15,7 @@
 * `ContentContainer`
     * Components
       * `EventsList`
-        * State: `events`, `artists[:id]`/`venues[:id]`/`teams[:id]`
+        * State: `events`, `performers[:id]`/`venues[:id]`
 
 ## Event Tickets
 * `TicketsIndexContainer` + `VenueMapContainer`
