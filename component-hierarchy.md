@@ -15,22 +15,26 @@
 * `ContentContainer`
   * State: `events`
     * Components
-      * `EventItem`
+      * `EventsList`
       * State: `events[:id]`, `artists[:id]`/`venues[:id]`/`teams[:id]`
 
 ## Event Tickets
-* `TicketsContainer` + `VenueMapContainer`
+* `TicketsIndexContainer` + `VenueMapContainer`
   * Components:
-    * `TicketItem`
-      * State: `tickets[:id]`, `seats[:id]`
+    * `TicketIndexItem`
+      * State: `tickets[:id]`
     * `VenueMap`
       * State: `venues[:id]`
 
-## Tracker
-* `TrackerContainer`
+## Profile
+* `TabsContainer`
   * Components:
-    * `TrackerTabs` + `TrackedItemsContainer`
-      * State: `users[:id]`, `artists[:id]`/`events[:id]`/`teams[:id]`/`venues[:id]`
+    * `TrackedItemsContainer`
+      * State: `current_user[:id]`, `performers`/`events`/`venues`
+    * `UserTicketsContainer`
+      * State: `current_user[:id]`, `tickets`
+    * `UserUpdateFormContainer
+      * State: `current_user[:id]`
 
 ## Session
 * `SessionFormContainer`
