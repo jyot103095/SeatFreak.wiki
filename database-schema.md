@@ -16,17 +16,9 @@ ___________________________________________________
 | `id` | integer | not null, primary key |
 | `name` | string | not null |
 | `image_url` | string | not null |
-| `genre` | string | not null, inclusion |
+| `type` | string | not null, inclusion |
 | `description` | text | |
-___________________________________________________
-
-## Teams
-| column_name | data_type | validations |
-|:-------------|:----------|:----------|
-| `id` | integer | not null, primary key |
-| `name` | string | not null |
-| `sport` | string | not null, inclusion|
-| `description` | text | |
+* `has_many` `trackers`, `:as => :trackable`
 ___________________________________________________
 
 ## Venues
@@ -38,6 +30,7 @@ ___________________________________________________
 | `address` | string | not null |
 | `image_url` | string | not null |
 | `description` | text | |
+* `has_many` `trackers`, `:as => :trackable`
 ___________________________________________________
 
 ## Events
@@ -45,12 +38,11 @@ ___________________________________________________
 |:-------------|:----------|:----------|
 | `id` | integer | not null, primary key |
 | `venue_id` | integer | not null, foreign key |
-| `performer_id` | integer | |
-| `team_id` | integer | |
 | `date` | time | not null |
 | `time` | time | not null |
 * `venue_id` refers to `venues`
 * index on `venue_id`
+* `has_many` `trackers`, `:as => :trackable`
 ______________________________________________
 
 ## EventPerformers
@@ -82,34 +74,16 @@ _______________________________________________
 * index on `event_id`
 ______________________________________________
 
-## Tracked Events
+## Tracked Items
 | column_name | data_type | validations |
 |:-------------|:----------|:----------|
 | `id` | integer | not null, primary key |
-| `event_id` | integer | not null, foreign key |
+| `tracked_item_id` | integer | not null, foreign key |
 | `user_id` | integer | not null, foreign key |
-* `event_id` refers to `events`
+| `tracked_item_type` | string | not null |
+* `tracked_item_id` refers to `events`/`performers`/`venues`
+* `belongs_to` `trackable`, `polymorphic: true`
 * `user_id` refers to `users`
-* index on `[ user_id, event_id ], unique: true`
+* index on `[ user_id, item_id ], unique: true`
+* index on `[tracked_item_type, tracked_item_id]`
 ______________________________________________
-
-## Tracked Performers
-| column_name | data_type | validations |
-|:-------------|:----------|:----------|
-| `id` | integer | not null, primary key |
-| `performer_id` | integer | not null, foreign key |
-| `user_id` | integer | not null, foreign key |
-* `performer_id` refers to `performers`
-* `user_id` refers to `users`
-* index on `[ user_id, performer_id ], unique: true`
-______________________________________________
-
-## Tracked Teams
-| column_name | data_type | validations |
-|:-------------|:----------|:----------|
-| `id` | integer | not null, primary key |
-| `team_id` | integer | not null, foreign key |
-| `user_id` | integer | not null, foreign key |
-* `team_id` refers to `teams`
-* `user_id` refers to `users`
-* index on `[ user_id, team_id ], unique: true`
