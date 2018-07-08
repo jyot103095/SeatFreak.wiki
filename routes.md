@@ -4,7 +4,7 @@
 * `/events/:event_id`
 * `/venues/:venue_id`
 * `/performers/:performer_id`
-* `/sell
+* `/sell`
 * `/checkout`
 
 
