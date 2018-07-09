@@ -7,5 +7,5 @@
 ## Event Tickets Page
 ![](https://i.imgur.com/an1hihV.png)
 
-## Tracker
+## User Profile
 ![](https://i.imgur.com/PQbHNCu.png)
