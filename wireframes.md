@@ -1,5 +1,5 @@
 ## Home Page
-![](https://imgur.com/a/ER7rWjK)
+![](https://i.imgur.com/DwYgkz0.png)
 
 ## New Session on Any Page
 ![](https://i.imgur.com/0GzvHHp.png)
