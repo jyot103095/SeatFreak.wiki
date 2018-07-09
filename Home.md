@@ -1,6 +1,6 @@
 Welcome to the SeatFreak wiki!
 
-SeatFreak, a SeatGeek clone, is an events ticketing website where users can buy/sell tickets to their favorite performer's concerts and sports games from/to other users.
+SeatFreak, a SeatGeek clone, is an events ticketing website where users can buy/sell tickets from/to other users. Users can also track their favorite events, performers, teams and venues!
 
 ## SeatFreak Proposal
 
