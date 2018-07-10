@@ -1,6 +1,6 @@
-1. Hosting on Heroku
-2. New account creation, login, and guest/demo login
-3. Buy/Sell Tickets
-4. Search using Criteria
-5. User tracked performers/events/venues
-6. Deal Score
+1. Hosting on Heroku (07/10/2018)
+2. New account creation, login, and guest/demo login (07/12/2018, 2 days)
+3. Buy/Sell Tickets (07/13/2018, 1 day)
+4. Search using Criteria (07/15/2018, 2 days)
+5. User tracked performers/events/venues (07/17/2018, 2 days)
+6. Deal Score (07/19/2018, 2 days)
