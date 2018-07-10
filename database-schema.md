@@ -5,7 +5,6 @@
 | `email` | string | not null, unique |
 | `password_digest` | string | not null |
 | `session_token` | string | not null, indexed, unique |
-| `image_url` | string | |
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 ___________________________________________________
@@ -15,7 +14,6 @@ ___________________________________________________
 |:-------------|:----------|:----------|
 | `id` | integer | not null, primary key |
 | `name` | string | not null |
-| `image_url` | string | not null |
 | `type` | string | not null, inclusion |
 | `description` | text | |
 * `has_many` `trackers`, `:as => :trackable`
@@ -28,7 +26,6 @@ ___________________________________________________
 | `name` | string | not null |
 | `city` | string | not null, inclusion|
 | `address` | string | not null |
-| `image_url` | string | not null |
 | `description` | text | |
 * `has_many` `trackers`, `:as => :trackable`
 ___________________________________________________
